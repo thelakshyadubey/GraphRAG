@@ -1,0 +1,11 @@
+langchain
+langchain-groq
+langchain-community
+langchain-neo4j
+langchain-experimental
+langchain-huggingface
+langchain-qdrant
+neo4j
+qdrant-client
+sentence-transformers
+python-dotenv
