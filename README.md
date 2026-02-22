@@ -83,3 +83,12 @@ The script logs every step. On first run, Neo4j AuraDB Free may take 30-90 secon
 - Neo4j AuraDB Free auto-pauses after a few minutes of inactivity. The script retries up to 8 times with 15-second gaps.
 - HuggingFace embeddings are generated via REST API so no local model download or GPU is required.
 - Qdrant collection is recreated on every run (`force_recreate=True`). Remove that flag if you want embeddings to persist across runs.
+
+
+##Screenshots
+<img width="1624" height="810" alt="image" src="https://github.com/user-attachments/assets/f66e180b-387c-4193-8e69-27980ecc3e7a" />
+<img width="1641" height="858" alt="image" src="https://github.com/user-attachments/assets/7da9588c-3c83-4ffd-84de-e03278e1ffee" />
+<img width="1638" height="864" alt="image" src="https://github.com/user-attachments/assets/5f4a453d-f9d6-4a59-9214-5eb037c0d147" />
+<img width="1633" height="851" alt="image" src="https://github.com/user-attachments/assets/0f050939-375a-4db8-9760-d080c95ec094" />
+<img width="1920" height="978" alt="image" src="https://github.com/user-attachments/assets/8ce9de1b-79fd-4876-ab76-d24f8f3371f0" />
+<img width="1915" height="971" alt="image" src="https://github.com/user-attachments/assets/0db7b19f-d2d9-4e47-af8b-f1b9a9c6979d" />
